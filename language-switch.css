@@ -1,0 +1,36 @@
+/* Language controls; existing English styles and content are preserved. */
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-card);
+}
+.language-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 34px;
+  padding: 2px 4px;
+  border-radius: 5px;
+  font: 600 12px/1.2 var(--font-sans);
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+.language-switch a[aria-current] {
+  color: var(--accent-contrast);
+  background: var(--accent-primary);
+}
+.language-switch a:hover { outline: 1px solid var(--accent-primary); }
+/* Longer French labels retain readable spacing in the shared layout. */
+html[lang="fr"] .translation-note { font-size: .95rem; }
+html[lang="fr"] header #main-nav ul { gap: clamp(.6rem, 1vw, 1rem); }
+html[lang="fr"] header #main-nav .nav-link { font-size: .9rem; }
+@media (max-width: 600px) {
+  html[lang="fr"] header #main-nav ul { gap: 0 .875rem; }
+  html[lang="fr"] header #main-nav .nav-link { font-size: .85rem; }
+}

@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Vaibhav Jaiswal | Physique des réacteurs et sûreté-criticité</title>
+  <meta name="description" content="Chercheur senior à l’ASNR, en physique des réacteurs, neutronique, sûreté-criticité et analyse des incertitudes, au sein de collaborations internationales.">
+  <meta name="keywords" content="Génie nucléaire, Physique des réacteurs, Neutronique, Données nucléaires, Diffusion thermique, Sûreté-criticité, ASNR">
+  <meta name="author" content="Dr Vaibhav Jaiswal">
+
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dr Vaibhav Jaiswal | Physique des réacteurs et sûreté-criticité">
+  <meta property="og:description" content="Chercheur senior à l’ASNR, en physique des réacteurs, neutronique, sûreté-criticité et analyse des incertitudes, au sein de collaborations internationales.">
+  <meta property="og:image" content="https://jaiswal-vaibhav.github.io/assets/photo_VJ_2026.webp">
+  <meta property="og:url" content="https://jaiswal-vaibhav.github.io/fr.html">
+  <meta property="og:image:alt" content="Portrait du Dr Vaibhav Jaiswal">
+  <meta name="twitter:image" content="https://jaiswal-vaibhav.github.io/assets/photo_VJ_2026.webp">
+  <link rel="canonical" href="https://jaiswal-vaibhav.github.io/fr.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Dr Vaibhav Jaiswal | Physique des réacteurs et sûreté-criticité">
+  <meta name="twitter:description" content="Chercheur senior à l’ASNR, en physique des réacteurs, neutronique, sûreté-criticité et analyse des incertitudes, au sein de collaborations internationales.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="assets/photo_VJ_2026.webp">
+  <link rel="shortcut icon" type="image/webp" href="assets/photo_VJ_2026.webp">
+
+  <!-- Fonts are hosted locally; license files are included with the assets. -->
+  <link href="assets/fonts/fonts.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css?v=20261115-audit">
+
+  <!-- Inline styles for read-more links -->
+  <style>
+    /* Global styles */
+    * {
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .read-more-link {
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      color: var(--accent-primary);
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .read-more-link:hover {
+      color: var(--accent-secondary);
+      text-decoration: underline;
+    }
+
+    .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .research-card p + p { margin-top: var(--spacing-md); }
+    @media (max-width: 992px) {
+      .research-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    .profile-focus {
+      display: block;
+      margin: .5rem 0;
+      font-size: .95rem;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* About Section - Justified Text Alignment */
+    .content-section p {
+      text-align: left;
+    }
+
+    /* Home Section - Reduce bottom spacing */
+    #home.section {
+      padding-bottom: 30px;
+    }
+
+    .home-container {
+      margin-bottom: 0;
+    }
+
+    /* Talks Section */
+    .talks-list {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .talk-item {
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-left: 4px solid var(--accent-primary);
+    }
+    .talk-header {
+      margin-bottom: 8px;
+    }
+    .talk-year {
+      display: inline-block;
+      background: #0066cc;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.9em;
+      margin-bottom: 8px;
+    }
+    .talk-item h3 {
+      margin: 8px 0;
+      font-size: 1.1em;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    .talk-location {
+      color: var(--text-secondary);
+      font-style: italic;
+      font-size: 0.95em;
+      font-weight: 500;
+    }
+    .talk-presentations {
+      margin: 8px 0 0 20px;
+    }
+    .talk-presentations li {
+      margin-bottom: 6px;
+      color: var(--text-secondary);
+    }
+
+    /* Back to Top Button */
+    #back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+    #back-to-top:hover {
+      background: #0056b3;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+    #back-to-top.show {
+      display: flex;
+    }
+
+    /* Enhanced Footer */
+    footer {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 40px 20px 20px;
+    }
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto 30px;
+    }
+    .footer-section h4 {
+      margin-bottom: 15px;
+      color: #66b5ff;
+    }
+    .footer-section p {
+      margin: 5px 0;
+      color: #ccc;
+    }
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-section ul li {
+      margin: 8px 0;
+    }
+    .footer-section ul li a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+      cursor: pointer;
+      pointer-events: auto;
+      position: relative;
+      z-index: 10;
+    }
+    .footer-section ul li a:hover {
+      color: #99ceff;
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+      color: #888;
+    }
+
+    .footer-bottom p {
+      color: #ccc;
+    }
+
+    /* Fix for links and buttons to be more accessible */
+    a, button {
+      -webkit-tap-highlight-color: rgba(0, 123, 255, 0.1);
+    }
+  </style>
+<link rel="alternate" hreflang="en" href="https://jaiswal-vaibhav.github.io/"><link rel="alternate" hreflang="fr" href="https://jaiswal-vaibhav.github.io/fr.html"><link rel="alternate" hreflang="x-default" href="https://jaiswal-vaibhav.github.io/"><meta property="og:locale" content="fr_FR"><link rel="stylesheet" href="language-switch.css?v=20261207-fr"></head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+  <header>
+    <a class="logo" href="#home" aria-label="Accueil">
+      <img src="assets/photo_VJ_2026.webp" alt="VJ" class="logo-photo">
+    </a>
+
+  <nav id="main-nav" aria-label="Navigation principale">
+    <ul>
+      <li><a href="#home" class="nav-link active">Accueil</a></li>
+      <li><a href="#research" class="nav-link">Recherche</a></li>
+      <li><a href="#recent-activities" class="nav-link">Actualités</a></li>
+      <li><a href="#publications" class="nav-link">Publications</a></li>
+      <li><a href="#talks" class="nav-link">Communications</a></li>
+      <li><a href="#teaching" class="nav-link">Encadrement</a></li>
+      <li><a href="#education" class="nav-link">Formation</a></li>
+      <li><a href="#opportunities" class="nav-link">Collaborer</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+    <div class="header-right">
+      <div class="language-switch" role="group" aria-label="Choisir la langue">
+        <a href="./#home" hreflang="en" data-language="en" aria-label="Version anglaise">EN</a>
+        <a href="fr.html#home" hreflang="fr" data-language="fr" aria-label="Version française" aria-current="true">FR</a>
+        <noscript><style>header .header-right { display: flex !important; } header .header-right > :not(.language-switch) { display: none !important; }</style></noscript>
+      </div><button id="search-toggle" type="button" aria-label="Ouvrir la recherche sur le site" aria-expanded="false" aria-controls="header-search">
+        <svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+      </button>
+      <div class="search-container" id="header-search">
+        <input type="text" id="search-bar" placeholder="Rechercher…" aria-label="Rechercher sur le site">
+        <button id="search-btn" aria-label="Rechercher">
+          <svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </button>
+      </div>
+
+      <button id="theme-toggle" aria-label="Changer de thème">
+        <svg class="sun-icon" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+
+
+  <main id="main-content" tabindex="-1">
+    <p id="search-status" role="status" aria-live="polite" hidden></p>
+    <!-- HOME SECTION -->
+    <section id="home" class="section active">
+      <div class="home-container">
+      <div class="intro-section">
+        <div class="profile-pic-container">
+          <img src="assets/photo_VJ_2026.webp" alt="Dr Vaibhav Jaiswal" class="profile-pic">
+          <div class="profile-ring"></div>
+        </div>
+
+        <h1>Dr Vaibhav Jaiswal</h1>
+        <p class="designation">Chercheur senior<br><span class="profile-focus">Physique des réacteurs · Neutronique · Sûreté-criticité</span><a href="https://www.asnr.fr/" target="_blank" rel="noopener">ASNR, France</a></p>
+
+        <div class="social-icons">
+          <a href="mailto:vaibhav.jaiswal@asnr.fr" aria-label="Courriel" class="social-link">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+          <a href="https://scholar.google.com/citations?user=OXhBC3QAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" class="social-link">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"></path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/vaibhav-jaiswal/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+            </svg>
+          </a>
+          <a href="https://orcid.org/0000-0001-6367-8458" target="_blank" rel="noopener" aria-label="ORCID" class="social-link">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 4.053-1.666 4.053-3.722 0-2.025-1.628-3.722-4.053-3.722h-2.297z"></path>
+            </svg>
+          </a>
+          <a href="https://cv.hal.science/vaibhav-jaiswal" target="_blank" rel="noopener" aria-label="HAL" class="social-link">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <rect width="24" height="24" rx="2" fill="none"></rect>
+              <text x="12" y="17" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="currentColor" text-anchor="middle">HAL</text>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h2>À propos</h2>
+        <p>
+          Je suis chercheur senior à l’Autorité de sûreté nucléaire et de radioprotection (ASNR). Mes travaux portent sur la physique des réacteurs, le transport des neutrons et la sûreté-criticité. J’étudie l’influence des données nucléaires et des modèles physiques sur les calculs de transport neutronique et sur leur accord avec les mesures expérimentales.
+        </p>
+        <p>
+          Je possède 12 ans d’expérience en recherche dans les domaines de la modélisation numérique, de l’évaluation des données nucléaires et des mesures expérimentales de diffusion neutronique. Mes travaux concernent le développement de lois de diffusion thermique, l’analyse de sensibilité, la propagation des incertitudes et l’effet du traitement des données nucléaires sur les calculs de physique des réacteurs et de sûreté-criticité.
+        </p>
+        <p>
+          Je contribue au projet JEFF de données nucléaires, je coordonne des activités internationales d’intercomparaison du traitement des données nucléaires et j’encadre des doctorants, des chercheurs postdoctoraux et des stagiaires de master. Après un doctorat à l’Université de Lille, mon parcours de recherche m’a conduit au CEA, à l’IRSN et à l’ASNR.
+        </p>
+      </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH SECTION -->
+    <section id="research" class="section">
+      <h2>Axes de recherche</h2>
+      <p class="section-intro">Mes recherches associent le transport neutronique, les mesures expérimentales et les méthodes numériques pour des applications en physique des réacteurs et en sûreté-criticité. Les collaborations internationales permettent de comparer les méthodes, de confronter les calculs aux expériences et de développer des logiciels de recherche.</p>
+      <div class="research-grid">
+        <div class="research-card">
+          <div class="research-icon" aria-hidden="true">⚛️</div>
+          <h3>Physique des réacteurs et sûreté-criticité</h3>
+          <p>J’étudie l’influence des choix de modélisation et des données nucléaires sur les calculs de transport neutronique, les facteurs de multiplication et les estimations d’incertitude dans les systèmes nucléaires. Ces travaux comprennent des analyses de sensibilité et des comparaisons avec les expériences de référence ICSBEP et IRPhE pour des applications en physique des réacteurs et en sûreté-criticité.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon" aria-hidden="true">🔬</div>
+          <h3>Diffusion thermique et modélisation des expériences</h3>
+          <p>Je développe et évalue des lois de diffusion thermique à partir de mesures neutroniques par temps de vol, de simulations de dynamique moléculaire et d’évaluations de sections efficaces. J’examine l’influence de la structure des matériaux, de la température et des hypothèses de modélisation sur le transport des neutrons thermiques et sur les calculs d’expériences de référence.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon" aria-hidden="true">💻</div>
+          <h3>Méthodes numériques et logiciels scientifiques</h3>
+          <p>Mes travaux de recherche et d’encadrement portent sur l’analyse de sensibilité, le traitement des covariances, la propagation des incertitudes, l’optimisation et l’échantillonnage sous contraintes physiques. Ils comprennent le développement de TARA, un outil Python destiné à être diffusé en source ouverte, ainsi que des travaux menés avec mon chercheur postdoctoral sur les réseaux de neurones informés par la physique pour modéliser les sections efficaces nucléaires, notamment les données de diffusion thermique.</p>
+          <p>Ces activités s’appuient sur une expérience des outils de traitement et d’évaluation des données nucléaires, dont NJOY, GAIA et FUDGE, ainsi que sur des recherches antérieures consacrées aux réseaux de neurones profonds pour l’élargissement Doppler des sections efficaces.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-icon" aria-hidden="true">🌐</div>
+          <h3>Collaborations internationales de recherche</h3>
+          <p>Je coordonne des activités d’intercomparaison du traitement des données nucléaires dans le cadre du NCSP, avec des partenaires des laboratoires nationaux de Los Alamos, de Lawrence Livermore et d’Oak Ridge. Ces travaux comparent les méthodes de traitement et évaluent leurs effets sur les sections efficaces et les calculs de sûreté-criticité.</p>
+          <p>Je contribue également au projet JEFF de données nucléaires et j’encadre le développement de TARA dans le cadre de la tâche 4.2 du projet européen APRENDE. Ces collaborations associent l’évaluation des données nucléaires, les études expérimentales, le développement logiciel et l’analyse d’expériences de référence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECENT ACTIVITIES SECTION -->
+    <section id="recent-activities" class="section">
+      <h2>Actualités</h2>
+      <p class="section-intro">Recherches en cours sur les données nucléaires, la diffusion thermique et la sûreté-criticité.</p>
+      <div class="activities-grid">
+      <article class="education-item">
+        <div class="education-year">En cours · Collaboration internationale</div>
+        <h3>NCSP : intercomparaison du traitement des données nucléaires</h3>
+        <p>Je coordonne des activités d’intercomparaison des données nucléaires dans le cadre du programme de sûreté-criticité nucléaire (NCSP), afin d’évaluer l’influence des paramètres de traitement des sections efficaces nucléaires sur les calculs de sûreté-criticité.</p>
+        <p>Ces travaux réunissent des partenaires internationaux, dont le laboratoire national de Los Alamos (LANL), le laboratoire national Lawrence Livermore (LLNL) et le laboratoire national d’Oak Ridge (ORNL).</p>
+        <p><a href="https://hal.science/hal-05688694v1" target="_blank" rel="noopener" title="Titre ou libellé original : Related presentation: Impact of Nuclear Data Processing Parameters on Cross Sections (HAL)">Présentation associée : influence des paramètres de traitement des données nucléaires sur les sections efficaces (HAL)</a></p>
+      </article>
+      <article class="education-item">
+        <div class="education-year">En cours · Méthodes de recherche</div>
+        <h3>Réseaux de neurones informés par la physique pour les données nucléaires</h3>
+        <p>Avec mon chercheur postdoctoral, je développe des approches fondées sur les réseaux de neurones informés par la physique pour améliorer les données de sections efficaces nucléaires, en particulier celles de diffusion thermique. Ces travaux en cours étudient comment les contraintes physiques peuvent guider la modélisation et l’amélioration des données.</p>
+      </article>
+      <article class="education-item">
+        <div class="education-year">En préparation · Manuscrits</div>
+        <h3>Diffusion thermique : contraintes physiques et effets du traitement</h3>
+        <p>Deux manuscrits sont en préparation, avec <em>Annals of Nuclear Energy</em> comme revue envisagée :</p>
+        <ul>
+          <li><em>Filtrage topologique pour un échantillonnage des lois de diffusion thermique respectant les bornes physiques</em></li>
+          <li><em>Quantification des effets du traitement des lois de diffusion thermique dans les calculs de criticité</em> — premier auteur : Thileepan Sathiyamurthi.</li>
+        </ul>
+        <p><a href="#publications">Consulter les manuscrits et les publications</a></p>
+      </article>
+      <article class="education-item">
+        <div class="education-year">En cours · APRENDE, tâche 4.2</div>
+        <h3>Développement de TARA pour l’analyse des incertitudes de diffusion thermique</h3>
+        <p>À la suite d’un financement obtenu en 2023 pour des recherches sur les incertitudes des données nucléaires, j’encadre les travaux postdoctoraux d’Aitor Bengoechea Fernández à l’ASNR sur le développement de TARA dans le cadre du projet européen APRENDE.</p>
+        <p>TARA est un outil Python destiné à être diffusé en source ouverte. Il génère des fichiers aléatoires de lois de diffusion thermique soumis à des contraintes physiques, afin d’étudier la propagation des incertitudes aux sections efficaces neutroniques, puis aux calculs de physique des réacteurs et de sûreté-criticité.</p>
+        <p><a href="#teaching">En savoir plus sur le projet et l’encadrement</a> · <a href="https://indico.bnl.gov/event/29405/contributions/118171/attachments/67331/115687/TSL_Uncertainty_JAISWAL.pdf" target="_blank" rel="noopener" title="Titre ou libellé original : Project overview (PDF)">Présentation du projet (PDF)</a></p>
+      </article>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS SECTION -->
+    <section id="publications" class="section">
+      <h2>Publications</h2>
+      <p class="section-intro">Travaux de recherche sur les données nucléaires, la diffusion thermique et la physique des réacteurs.</p>
+      <p class="translation-note">Les titres des publications et des communications sont traduits en français pour faciliter la lecture. Les liens renvoient aux documents originaux ; les noms des revues sont conservés.</p><h3>Manuscrits en préparation</h3>
+      <p>Les travaux ci-dessous sont en cours. <em>Annals of Nuclear Energy</em> est la revue envisagée ; ces manuscrits ne sont ni publiés ni acceptés à ce jour.</p>
+      <ul class="publications-list manuscripts-list">
+        <li>« Filtrage topologique pour un échantillonnage des lois de diffusion thermique respectant les bornes physiques ». En préparation ; revue envisagée : <em>Annals of Nuclear Energy</em>.</li>
+        <li>« Quantification des effets du traitement des lois de diffusion thermique dans les calculs de criticité ». Premier auteur : Thileepan Sathiyamurthi. En préparation ; revue envisagée : <em>Annals of Nuclear Energy</em>.</li>
+      </ul>
+      <h3>Publications, prépublications et contributions à des conférences</h3>
+      <ol class="publications-list">
+        <li>Aitor Bengoechea Fernández et <strong>Vaibhav Jaiswal</strong>, « <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6963228" target="_blank" rel="noopener">Les choix de procédure déterminent les incertitudes des lois de diffusion thermique</a> », prépublication SSRN, mise en ligne le 18 juin 2026. <a href="https://asnr.hal.science/hal-05671122" target="_blank" rel="noopener" title="Titre ou libellé original : HAL record">Notice HAL</a>.</li>
+
+        <li><strong>Vaibhav Jaiswal</strong> et Pierre Solé, « <a href="https://doi.org/10.1080/00295639.2025.2530301" target="_blank" rel="noopener" title="Titre ou libellé original : An Optimization Approach to Improve Thermal Scattering Law Using Experimental Total Cross-Section Data">Une approche d’optimisation pour améliorer les lois de diffusion thermique à partir de données expérimentales de section efficace totale</a> », Nuclear Science and Engineering, 200 (sup1), S707–S726, 2026 (première publication en ligne en 2025).</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong> et Cédric Jouanne, « <a href="https://doi.org/10.1080/00295639.2025.2508040" target="_blank" rel="noopener" title="Titre ou libellé original : Quantification and Propagation of Uncertainties in R-Matrix Limited Resonance Parameters">Quantification et propagation des incertitudes sur les paramètres de résonance dans le formalisme de la matrice R limitée (RML)</a> », Nuclear Science and Engineering, 200 (sup1), S659–S675, 2026 (première publication en ligne en 2025).</li>
+
+        <li>Barthélémi Petillon, Arthur Peron, Romain Vuiart, <strong>Vaibhav Jaiswal</strong> et Mariya Brovchenko, « <a href="https://doi.org/10.1080/00295639.2026.2694300" target="_blank" rel="noopener" title="Titre ou libellé original : CALINS: A New ASNR Software for Nuclear Data Sensitivity Analysis, Uncertainty Propagation, and Assimilation of Integral Experiments">CALINS : un nouveau logiciel de l’ASNR pour l’analyse de sensibilité aux données nucléaires, la propagation des incertitudes et l’assimilation d’expériences intégrales</a> », Nuclear Science and Engineering, publication en ligne le 15 juillet 2026, p. 1–13.</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, « <a href="https://hal.science/hal-05688694" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of Nuclear Data Processing Parameters on Cross Sections">Influence des paramètres de traitement des données nucléaires sur les sections efficaces</a> », WONDER-2026, Aix-en-Provence, France, du 29 juin au 3 juillet 2026 (communication à une conférence).</li>
+
+        <li>Aitor Bengoechea Fernández, Romain Vuiart et <strong>Vaibhav Jaiswal</strong>, « <a href="https://indico.global/event/14279/contributions/152712/" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of Thermal Scattering Law Uncertainty on Benchmarks Sensitive to Polyethylene">Influence des incertitudes des lois de diffusion thermique sur des expériences de référence sensibles au polyéthylène</a> », WONDER-2026, Aix-en-Provence, France, le 3 juillet 2026 (communication présentée par Aitor Bengoechea Fernández).</li>
+
+        <li><strong>Vaibhav Jaiswal</strong> et Abdoul-Aziz Zakari, « <a href="https://asnr.hal.science/hal-05455008" target="_blank" rel="noopener" title="Titre ou libellé original : Intercomparison of nuclear data processing">Intercomparaison du traitement des données nucléaires</a> », Semaine des données nucléaires 2025 / AMWG, laboratoire national de Brookhaven, États-Unis, du 6 au 9 janvier 2026 (communication à une conférence).</li>
+
+        <li><strong>Vaibhav Jaiswal</strong> et Aitor Bengoechea Fernández, « <a href="https://asnr.hal.science/hal-05455000" target="_blank" rel="noopener" title="Titre ou libellé original : Towards TSL uncertainty">Vers la quantification des incertitudes des lois de diffusion thermique</a> », Semaine des données nucléaires 2025 / AMWG, laboratoire national de Brookhaven, États-Unis, du 6 au 9 janvier 2026 (communication à une conférence).</li>
+
+        <li>Barthélémi Petillon, Arthur Peron, Romain Vuiart, <strong>Vaibhav Jaiswal</strong> et Mariya Brovchenko, « <a href="https://hal.science/hal-05111043" target="_blank" rel="noopener" title="Titre ou libellé original : CALINS: A New ASNR Software for Sensitivity and Uncertainty Analysis in Nuclear Criticality Safety Evaluations">CALINS : un nouveau logiciel de l’ASNR pour l’analyse des sensibilités et des incertitudes dans les évaluations de sûreté-criticité</a> », actes de NCSD 2025, Austin, Texas, États-Unis, du 14 au 18 septembre 2025, p. 282–289.</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, « <a href="https://hal.science/hal-05454932" target="_blank" rel="noopener" title="Titre ou libellé original : Impact Of Thermal Scattering Law on UOX And MOX Configurations of the CREOLE Benchmark">Influence des lois de diffusion thermique sur les configurations UOX et MOX de l’expérience de référence CREOLE</a> », 16e conférence sur les données nucléaires pour la science et la technologie, Madrid, du 22 au 27 juin 2025 (contribution à une conférence).</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, Pierre Solé, Aparna Allannavar Basavaraja, Romain Vuiart, « <a href="https://hal.science/hal-05454918" target="_blank" rel="noopener" title="Titre ou libellé original : Uncertainty Driven Approach For Enhanced Criticality Safety Studies">Une approche fondée sur les incertitudes pour améliorer les études de sûreté-criticité</a> », 16e conférence sur les données nucléaires pour la science et la technologie, Madrid, du 22 au 27 juin 2025 (contribution à une conférence).</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong>, « Estimation des incertitudes sur la section efficace de diffusion thermique de l’eau légère à haute température », 16e conférence sur les données nucléaires pour la science et la technologie, Madrid, du 22 au 27 juin 2025 (contribution à une conférence). <a href="https://nd2025madrid.com/wp-content/uploads/2025/06/scientific-programme_v03.pdf" target="_blank" rel="noopener">Programme de la conférence (PDF)</a>.</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong>, Cédric Jouanne, « Échantillonnage des paramètres du domaine des résonances non résolues pour quantifier les incertitudes sur les tables de probabilités », 16e conférence sur les données nucléaires pour la science et la technologie, Madrid, du 22 au 27 juin 2025 (contribution à une conférence). <a href="https://nd2025madrid.com/wp-content/uploads/2025/06/scientific-programme_v03.pdf" target="_blank" rel="noopener">Programme de la conférence (PDF)</a>.</li>
+
+        <li>M. Brovchenko, B. Dechenaux, <strong>V. Jaiswal</strong>, P. Solé, S. Araki, S. Gunji, K. Suyama, « Expériences critiques hétérogènes dans l’installation STACY à forte sensibilité aux lois de diffusion thermique de l’eau », 16e conférence sur les données nucléaires pour la science et la technologie, Madrid, du 22 au 27 juin 2025 (contribution à une conférence). <a href="https://nd2025madrid.com/wp-content/uploads/2025/06/scientific-programme_v03.pdf" target="_blank" rel="noopener">Programme de la conférence (PDF)</a>.</li>
+
+        <li>Luiz Leal et al. (dont <strong>Vaibhav Jaiswal</strong>), « <a href="https://www.ans.org/pubs/proceedings/article-59243/" target="_blank" rel="noopener">Validation sur des expériences de référence à différentes températures pour H₂O et D₂O à partir d’expériences réalisées avec le nouveau dispositif IPEN/MB-01</a> », actes de NCSD 2025, Austin, Texas, États-Unis, du 14 au 18 septembre 2025, p. 222–230.</li>
+
+        <li>P. Solé, <strong>V. Jaiswal</strong>, A. B. Allannavar, C. Jouanne, B. Petillon et M. Brovchenko, « <a href="https://doi.org/10.1051/epjconf/202430207012" target="_blank" rel="noopener" title="Titre ou libellé original : Investigation of uncertainty propagation in the resolved resonance range">Étude de la propagation des incertitudes dans le domaine des résonances résolues</a> », EPJ Web of Conferences, 302, 07012, 2024.</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong>, Cédric Jouanne et Vivian Salino, « <a href="https://doi.org/10.1051/epjconf/202429405001" target="_blank" rel="noopener" title="Titre ou libellé original : Assessment of covariance processing with GAIA for nuclear data uncertainty propagation">Évaluation du traitement des covariances avec GAIA pour la propagation des incertitudes des données nucléaires</a> », EPJ Web of Conferences, 294, 05001, 2024.</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, « <a href="https://doi.org/10.13182/PHYSOR24-43335" target="_blank" rel="noopener" title="Titre ou libellé original : An Optimization Approach to Improve Thermal Scattering Law Using Experimental Total Cross Section Data">Une approche d’optimisation pour améliorer les lois de diffusion thermique à partir de données expérimentales de section efficace totale</a> », Conférence internationale sur la physique des réacteurs (PHYSOR), San Francisco, du 21 au 24 avril 2024.</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong> et Cédric Jouanne, « <a href="https://doi.org/10.13182/PHYSOR24-43558" target="_blank" rel="noopener" title="Titre ou libellé original : On the Possible Use of Propagation of Resonance Parameters Uncertainties Using the R-Matrix Formalism">Étude de la possibilité de propager les incertitudes des paramètres de résonance à l’aide du formalisme de la matrice R</a> », Conférence internationale sur la physique des réacteurs (PHYSOR), San Francisco, du 21 au 24 avril 2024.</li>
+
+        <li>Luiz Leal, Nicolas Leclaire et <strong>Vaibhav Jaiswal</strong>, « <a href="https://doi.org/10.1016/j.anucene.2024.110795" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of experimental effects on a resolved resonance evaluation for practical applications">Influence des effets expérimentaux sur une évaluation dans le domaine des résonances résolues pour des applications pratiques</a> », Annals of Nuclear Energy, 208, 110795, 2024.</li>
+
+        <li>Pierre Solé, <strong>Vaibhav Jaiswal</strong>, Cédric Jouanne et Vivian Salino, « <a href="https://asnr.hal.science/irsn-04890549" target="_blank" rel="noopener" title="Titre ou libellé original : Assessment of covariance processing with GAIA for nuclear data uncertainty propagation">Évaluation du traitement des covariances avec GAIA pour la propagation des incertitudes des données nucléaires</a> », Atelier international sur l’évaluation des données nucléaires pour les applications aux réacteurs (WONDER-2023), 2023 (communication à une conférence).</li>
+
+        <li>N. Leclaire et <strong>V. Jaiswal</strong>, « <a href="https://doi.org/10.3390/jne4030035" target="_blank" rel="noopener" title="Titre ou libellé original : The Plutonium Temperature Effect Program">Le programme d’étude de l’effet de la température sur le plutonium</a> », Journal of Nuclear Engineering, 4 (3), 535–551, 2023.</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, Luiz Leal et Alexander I. Kolesnikov, « <a href="https://doi.org/10.1051/epjconf/202328417008" target="_blank" rel="noopener" title="Titre ou libellé original : Thermal scattering law for ice based on neutron time-of-flight experiments carried out at the SEQUOIA spectrometer at the Oak Ridge National Laboratory">Loi de diffusion thermique de la glace fondée sur des expériences neutroniques par temps de vol réalisées au spectromètre SEQUOIA du laboratoire national d’Oak Ridge</a> », EPJ Web of Conferences, 284, 17008, 2023 (actes de ND2022).</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, Nicolas Leclaire, Edwin Javier Cordova Uvidia, Aurélie Bardelay et Kemal Ramic, « <a href="https://doi.org/10.13182/T126-37482" target="_blank" rel="noopener" title="Titre ou libellé original : Development of Thermal Scattering Law for Hydrogen Fluoride for Criticality Safety Applications">Développement d’une loi de diffusion thermique pour le fluorure d’hydrogène dans les applications de sûreté-criticité</a> », actes de NCSD 2022, Anaheim, Californie, États-Unis, du 12 au 16 juin 2022, p. 47–56.</li>
+
+        <li>Luiz Leal, Nicolas Leclaire et <strong>Vaibhav Jaiswal</strong>, « <a href="https://doi.org/10.13182/T126-37409" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of Missing Resonance Levels on Benchmark Calculations">Influence des niveaux de résonance manquants sur les calculs d’expériences de référence</a> », Conférence thématique de la division de sûreté-criticité nucléaire (NCSD), Anaheim, Californie, du 12 au 16 juin 2022, p. 30–37.</li>
+
+        <li>Arthur Pignet, Luiz Leal et <strong>Vaibhav Jaiswal</strong>, « <a href="https://doi.org/10.48550/arXiv.2208.07224" target="_blank" rel="noopener" title="Titre ou libellé original : Cross Section Doppler Broadening prediction using Physically Informed Deep Neural Networks">Prédiction de l’élargissement Doppler des sections efficaces à l’aide de réseaux de neurones profonds informés par la physique</a> », prépublication arXiv, arXiv:2208.07224, 2022.</li>
+
+        <li>Romain Vuiart, Mariya Brovchenko, Julien Taforeau, <strong>Vaibhav Jaiswal</strong> et Eric Dumonteil, « <a href="https://doi.org/10.1080/00295639.2021.1991761" target="_blank" rel="noopener" title="Titre ou libellé original : A Versatile Methodology for Reactor Pressure Vessel Aging Assessments">Une méthodologie polyvalente pour l’évaluation du vieillissement des cuves de réacteur</a> », Nuclear Science and Engineering, 196 (4), 455–477, 2022 (première publication en ligne en 2021).</li>
+
+        <li><strong>Vaibhav Jaiswal</strong>, Luiz Leal et Alexander I. Kolesnikov, « <a href="https://doi.org/10.1051/epjconf/202023914007" target="_blank" rel="noopener" title="Titre ou libellé original : Analysis of the time-of-flight neutron scattering cross-section data for light water measured at the SEQUOIA spectrometer, Spallation Neutron Source (SNS)">Analyse des données de section efficace de diffusion neutronique de l’eau légère mesurées par temps de vol au spectromètre SEQUOIA de la source de neutrons par spallation (SNS)</a> », EPJ Web of Conferences, 239, 14007, 2020 (actes de ND2019).</li>
+
+        <li>Luiz Leal, <strong>Vaibhav Jaiswal</strong> et Alexander I. Kolesnikov, « <a href="https://doi.org/10.1051/epjconf/202023914005" target="_blank" rel="noopener" title="Titre ou libellé original : High-resolution neutron time-of-flight measurements for light water at the Spallation Neutron Source (SNS), Oak Ridge National Laboratory">Mesures neutroniques par temps de vol à haute résolution pour l’eau légère à la source de neutrons par spallation (SNS), laboratoire national d’Oak Ridge</a> », EPJ Web of Conferences, 239, 14005, 2020 (actes de ND2019).</li>
+
+        <li>R. Ichou, <strong>V. Jaiswal</strong>, L. Leal, F. Réal, V. Vallet, « <a href="https://hal.science/hal-02463773" target="_blank" rel="noopener" title="Titre ou libellé original : Testing thermal scattering law for light water at 600 K using VESTA 2.2.0 depletion calculations">Validation des lois de diffusion thermique de l’eau légère à 600 K par des calculs d’évolution avec VESTA 2.2.0</a> », ICNC 2019 — 11e conférence internationale sur la sûreté-criticité nucléaire, Paris, France, 2019.</li>
+
+        <li><strong>V. Jaiswal</strong>, L. Leal, N. Leclaire, F. Réal, V. Vallet, « <a href="https://hal.science/hal-02377307" target="_blank" rel="noopener" title="Titre ou libellé original : Evaluation of thermal scattering law for light water based on new time-of-flight measurements at the Institut Laue-Langevin (ILL)">Évaluation d’une loi de diffusion thermique pour l’eau légère à partir de nouvelles mesures par temps de vol à l’Institut Laue-Langevin (ILL)</a> », PHYTRA4 — 4e conférence internationale sur la physique et la technologie des réacteurs et leurs applications, Marrakech, Maroc, du 17 au 19 septembre 2018.</li>
+
+        <li><strong>V. Jaiswal</strong>, L. Leal, « <a href="https://asnr.hal.science/hal-05462581" target="_blank" rel="noopener" title="Titre ou libellé original : Investigation of frequency spectrum of light water to generate thermal scattering law">Étude du spectre de fréquences de l’eau légère pour générer une loi de diffusion thermique</a> », PHYSOR 2018 : la physique des réacteurs au service de systèmes plus efficaces, Mexique, 2018.</li>
+
+        <li><strong>V. Jaiswal</strong>, L. Leal et al., « <a href="https://doi.org/10.1051/epjconf/201714613006" target="_blank" rel="noopener" title="Titre ou libellé original : Measurement of double differential cross-section of light water at high temperature and pressure to generate S(α,β)">Mesure de la section efficace doublement différentielle de l’eau légère à haute température et haute pression pour générer S(α,β)</a> », EPJ Web of Conferences, 146, 13006, 2017.</li>
+      </ol>
+
+    </section>
+
+    <!-- TALKS/PRESENTATIONS SECTION -->
+    <section id="talks" class="section">
+      <h2>Communications et contributions à des conférences</h2>
+      <p class="section-intro">Sélection de communications et de contributions cosignées à des conférences internationales :</p>
+      <div class="talks-list">
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2026</span>
+            <h3><a href="https://indico.global/event/14279/overview" target="_blank" rel="noopener">7e atelier international sur l’évaluation des données nucléaires pour les applications aux réacteurs (WONDER-2026)</a></h3>
+            <p class="talk-location">Hôtel Aquabella, Aix-en-Provence, France | Du 29 juin au 3 juillet 2026</p>
+          </div>
+          <ul class="talk-presentations">
+            <li><a href="https://indico.global/event/14279/contributions/153309/" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of Nuclear Data Processing Parameters on Cross Sections and Criticality Safety Benchmarks">Influence des paramètres de traitement des données nucléaires sur les sections efficaces et les expériences de référence en sûreté-criticité</a> — Présentation par Vaibhav Jaiswal (ASNR)</li>
+            <li><a href="https://indico.global/event/14279/contributions/152712/" target="_blank" rel="noopener" title="Titre ou libellé original : Impact of Thermal Scattering Law Uncertainty on Benchmarks Sensitive to Polyethylene">Influence des incertitudes des lois de diffusion thermique sur des expériences de référence sensibles au polyéthylène</a> — Présentation par Aitor Bengoechea Fernández (ASNR) ; cosignée avec Romain Vuiart et Vaibhav Jaiswal (ASNR)</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2026</span>
+            <h3>Semaine des données nucléaires 2025 — Groupe de travail sur les méthodes analytiques (AMWG)</h3>
+            <p class="talk-location">Laboratoire national de Brookhaven (BNL), Brookhaven, États-Unis | Du 6 au 9 janvier 2026</p>
+          </div>
+          <ul class="talk-presentations">
+            <li><a href="https://asnr.hal.science/hal-05455008v1" target="_blank" rel="noopener" title="Titre ou libellé original : Intercomparison of nuclear data processing">Intercomparaison du traitement des données nucléaires</a></li>
+            <li><a href="https://asnr.hal.science/hal-05455000v1" target="_blank" rel="noopener" title="Titre ou libellé original : Towards TSL uncertainty">Vers la quantification des incertitudes des lois de diffusion thermique</a></li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2025</span>
+            <h3>16e conférence sur les données nucléaires pour la science et la technologie (ND2025)</h3>
+            <p class="talk-location">Madrid, Espagne | Du 22 au 27 juin 2025</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Influence des lois de diffusion thermique sur les configurations UOX et MOX de l’expérience de référence CREOLE</li>
+            <li>Une approche fondée sur les incertitudes pour améliorer les études de sûreté-criticité</li>
+            <li>Estimation des incertitudes sur la section efficace de diffusion thermique de l’eau légère à haute température (avec Pierre Solé)</li>
+            <li>Échantillonnage des paramètres du domaine des résonances non résolues pour quantifier les incertitudes sur les tables de probabilités (avec Pierre Solé)</li>
+            <li>Expériences critiques hétérogènes dans l’installation STACY à forte sensibilité aux lois de diffusion thermique de l’eau (avec Mariya Brovchenko)</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2024</span>
+            <h3>Conférence internationale sur la physique des réacteurs (PHYSOR)</h3>
+            <p class="talk-location">San Francisco, États-Unis | Du 21 au 24 avril 2024</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Une approche d’optimisation pour améliorer les lois de diffusion thermique à partir de données expérimentales de section efficace totale</li>
+            <li>Étude de la possibilité de propager les incertitudes des paramètres de résonance à l’aide du formalisme de la matrice R</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2023</span>
+            <h3>Atelier international sur l’évaluation des données nucléaires pour les applications aux réacteurs (WONDER)</h3>
+            <p class="talk-location">2023</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Évaluation du traitement des covariances avec GAIA pour la propagation des incertitudes des données nucléaires (avec Pierre Solé)</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2022</span>
+            <h3>Conférence thématique de la division de sûreté-criticité nucléaire (NCSD)</h3>
+            <p class="talk-location">Anaheim, Californie, États-Unis | Du 12 au 16 juin 2022</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Développement d’une loi de diffusion thermique pour le fluorure d’hydrogène dans les applications de sûreté-criticité</li>
+            <li>Influence des niveaux de résonance manquants sur les calculs d’expériences de référence (avec Luiz Leal)</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2022</span>
+            <h3>PHYSOR 2022</h3>
+            <p class="talk-location">Pittsburgh, Pennsylvanie, États-Unis | Du 15 au 20 mai 2022</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Prédiction de l’élargissement Doppler des sections efficaces à l’aide de réseaux de neurones profonds informés par la physique</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2019</span>
+            <h3>Conférence internationale sur les données nucléaires pour la science et la technologie</h3>
+            <p class="talk-location">Pékin, Chine | 2019</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Analyse des données de section efficace de diffusion de l’eau légère mesurées par temps de vol au spectromètre SEQUOIA</li>
+            <li>Mesures neutroniques par temps de vol à haute résolution pour l’eau légère à la SNS</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2019</span>
+            <h3>11e conférence internationale sur la sûreté-criticité nucléaire (ICNC)</h3>
+            <p class="talk-location">Paris, France | 2019</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Validation des lois de diffusion thermique de l’eau légère à 600 K par des calculs d’évolution avec VESTA 2.2.0</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2018</span>
+            <h3>PHYTRA4 — 4e conférence internationale sur la physique et la technologie des réacteurs et leurs applications</h3>
+            <p class="talk-location">Marrakech, Maroc | Du 17 au 19 septembre 2018</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Évaluation d’une loi de diffusion thermique pour l’eau légère à partir de nouvelles mesures par temps de vol à l’Institut Laue-Langevin (ILL)</li>
+          </ul>
+        </div>
+
+        <div class="talk-item">
+          <div class="talk-header">
+            <span class="talk-year">2018</span>
+            <h3>PHYSOR 2018 : la physique des réacteurs au service de systèmes plus efficaces</h3>
+            <p class="talk-location">Mexique | 2018</p>
+          </div>
+          <ul class="talk-presentations">
+            <li>Étude du spectre de fréquences de l’eau légère pour générer une loi de diffusion thermique</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHING SECTION -->
+    <section id="teaching" class="section">
+      <h2>Enseignement et encadrement</h2>
+      <p class="section-intro">J’encadre des travaux de recherche doctorale et postdoctorale ainsi que des projets de master en données nucléaires et en neutronique, avec un accent sur la modélisation, l’analyse des incertitudes et les applications à la physique des réacteurs et à la sûreté-criticité.</p>
+      <h3>Encadrements de recherche en cours</h3>
+      <ul class="supervised-list">
+        <li>
+          <div class="supervision-header">
+            <span class="year">Depuis 2025</span>
+            <span class="name"><a href="https://www.linkedin.com/in/aitor-bengoechea-fern%C3%A1ndez-370899212/" target="_blank" rel="noopener">Aitor Bengoechea Fernández</a></span>
+            <span class="role">Encadrement postdoctoral</span>
+          </div>
+          <p>Chercheur postdoctoral à l’ASNR, travaillant sur les incertitudes des lois de diffusion thermique dans le cadre du projet TARA.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Contexte du projet :</strong> En 2023, j’ai obtenu un financement pour des recherches sur les incertitudes des données nucléaires et l’amélioration des sections efficaces de diffusion thermique. Ces travaux ont conduit au projet TARA, actuellement développé avec Aitor Bengoechea Fernández dans le cadre de la tâche 4.2 d’APRENDE.</p>
+            <p><strong>Recherche :</strong> TARA — analyse des incertitudes des lois de diffusion thermique à partir de fichiers aléatoires. Nous développons ensemble un outil Python destiné à être diffusé en source ouverte pour générer des fichiers aléatoires de lois de diffusion thermique sous contraintes physiques et évaluer leur influence sur les sections efficaces neutroniques, la physique des réacteurs et les calculs de sûreté-criticité.</p>
+            <p>Ces travaux s’inscrivent dans la tâche 4.2 d’APRENDE consacrée à la diffusion des neutrons thermiques. Ils examinent l’effet des choix d’échantillonnage sur les estimations d’incertitude, en s’appuyant sur des données expérimentales et de simulation pour définir des variations physiquement pertinentes dans les matériaux modérateurs.</p>
+            <p><strong>Résultat de recherche :</strong> Coauteur de l’article «  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6963228" target="_blank" rel="noopener">Les choix de procédure déterminent les incertitudes des lois de diffusion thermique</a> », disponible sous forme de prépublication SSRN utilisant le graphite comme cas d’étude.</p>
+            <p><a href="https://indico.bnl.gov/event/29405/contributions/118171/attachments/67331/115687/TSL_Uncertainty_JAISWAL.pdf" target="_blank" rel="noopener" title="Titre ou libellé original : TARA project overview — AMWG 2026 slides (PDF)">Présentation du projet TARA — diapositives de la réunion AMWG 2026 (PDF)</a></p>
+          </div>
+        </li>
+      </ul>
+      <h3 class="mt-lg">Anciens chercheurs et étudiants encadrés</h3>
+      <ul class="supervised-list">
+        <li>
+          <div class="supervision-header">
+            <span class="year">2026</span>
+            <span class="name">Thileepan Sathiyamurthi</span>
+            <span class="role">Stage de master</span>
+          </div>
+          <p>Recherche actuellement un poste en recherche ou une autre opportunité professionnelle.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Stage :</strong> Avril–octobre 2026 · Université Paris Sorbonne.</p>
+            <p><strong>Recherche :</strong> Influence des paramètres de traitement des données de diffusion thermique sur les études de sûreté-criticité.</p>
+            <p><strong>Contribution scientifique :</strong> Premier auteur du manuscrit «  <em>Quantification des effets du traitement des lois de diffusion thermique dans les calculs de criticité</em> », en préparation avec <em>Annals of Nuclear Energy</em> comme revue envisagée.</p>
+            <p>Pour toute opportunité de recherche ou d’emploi adaptée à son profil, <a href="mailto:vaibhav.jaiswal@asnr.fr?subject=Recommandation%20pour%20Thileepan%20Sathiyamurthi">vous pouvez me contacter</a> pour discuter de son expérience ou demander une recommandation.</p>
+          </div>
+        </li>
+        <li>
+          <div class="supervision-header">
+            <span class="year">2023–2025</span>
+            <span class="name"><a href="https://www.linkedin.com/in/pierre-sol%C3%A9-b298a5195/" target="_blank" rel="noopener">Pierre Solé</a></span>
+            <span class="role">Encadrement de recherche doctorale</span>
+          </div>
+          <p>Chercheur postdoctoral au laboratoire national de Los Alamos, États-Unis.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Travaux de thèse :</strong> <a href="https://theses.hal.science/tel-05414893" target="_blank" rel="noopener" title="Titre ou libellé original : Nuclear Data Uncertainties Processing and Propagation">Traitement et propagation des incertitudes des données nucléaires</a>.</p>
+            <p><strong>Contributions scientifiques :</strong> Développement du module de traitement des covariances COP et de NDSampler pour le traitement et la propagation des incertitudes des données nucléaires. <a href="https://recherche-expertise.asnr.fr/page/traitement-propagation-incertitudes-dans-donnees-nucleaires" target="_blank" rel="noopener">Soutenance de thèse le 4 novembre 2025</a>.</p>
+            <p><strong>Publication sélectionnée :</strong> <a href="https://doi.org/10.1080/00295639.2025.2508040" target="_blank" rel="noopener" title="Titre ou libellé original : Quantification and Propagation of Uncertainties in R-Matrix Limited Resonance Parameters">Quantification et propagation des incertitudes sur les paramètres de résonance dans le formalisme de la matrice R limitée (RML)</a>, Nuclear Science and Engineering, 2026.</p>
+          </div>
+        </li>
+        <li>
+          <div class="supervision-header">
+            <span class="year">2024</span>
+            <span class="name"><a href="https://www.linkedin.com/in/aparnaallannavar/" target="_blank" rel="noopener">Aparna Basavaraja Allannavar</a></span>
+            <span class="role">Stage de master</span>
+          </div>
+          <p>Doctorante à l’<a href="https://ant.upc.edu/en/people" target="_blank" rel="noopener">Universitat Politècnica de Catalunya (UPC), Barcelone, Espagne</a>.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Sujet de stage :</strong> Vers une meilleure compréhension de la quantification des incertitudes des données nucléaires : comparaison des méthodes sandwich et d’échantillonnage.</p>
+            <p><strong>Recherches actuelles :</strong> Thèse commencée en 2025 sur les sections efficaces de réactions induites par les neutrons auprès de l’installation n_TOF du CERN, avec un intérêt particulier pour la capture radiative dans le domaine des résonances résolues.</p>
+            <p><strong>Activité de recherche :</strong> Présentation de «  <a href="https://indico.global/event/14279/contributions/153303/" target="_blank" rel="noopener" title="Titre ou libellé original : New high-resolution measurement of ⁵⁶Fe(n,γ) cross-section at CERN’s n_TOF facility">Nouvelle mesure à haute résolution de la section efficace de ⁵⁶Fe(n,γ) auprès de l’installation n_TOF du CERN</a>  » à WONDER-2026 et d’un <a href="https://indico.cern.ch/event/1671883/sessions/657852/" target="_blank" rel="noopener">point d’avancement sur l’analyse de la capture sur le fer 56</a> lors de la réunion de la collaboration n_TOF en septembre 2026.</p>
+          </div>
+        </li>
+        <li>
+          <div class="supervision-header">
+            <span class="year">2023</span>
+            <span class="name"><a href="https://www.linkedin.com/in/guillaume-boutes-6b290624a/" target="_blank" rel="noopener">Guillaume Boutes</a></span>
+            <span class="role">Stage de master</span>
+          </div>
+          <p>Travaille chez Orano.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Sujet de stage :</strong> Analyse des incertitudes des lois de diffusion thermique.</p>
+          </div>
+        </li>
+        <li>
+          <div class="supervision-header">
+            <span class="year">2020</span>
+            <span class="name"><a href="https://www.linkedin.com/in/bachir-hassa%C3%AFne-5ab973195/" target="_blank" rel="noopener">Bachir Hassaïne</a></span>
+            <span class="role">Stage de master</span>
+          </div>
+          <p>Ingénieur en sûreté nucléaire au sein du <a href="https://www.linkedin.com/company/16185068/" target="_blank" rel="noopener">Groupe D&amp;S</a>.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Sujet de stage :</strong> Étude de l’influence de différentes méthodes de traitement à la volée des lois de diffusion thermique sur les applications en physique des réacteurs et en sûreté-criticité.</p>
+          </div>
+        </li>
+        <li>
+          <div class="supervision-header">
+            <span class="year">2019</span>
+            <span class="name"><a href="https://www.linkedin.com/in/javier-cordova-uvidia/" target="_blank" rel="noopener">Edwin Javier Córdova Uvidia</a></span>
+            <span class="role">Stage de master</span>
+          </div>
+          <p>Contribution scientifique aux données de diffusion thermique pour la sûreté-criticité.</p>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">En savoir plus</button>
+          <div class="supervision-details">
+            <p><strong>Sujet de stage :</strong> Développement de données de lois de diffusion thermique pour le fluorure d’hydrogène.</p>
+            <p><strong>Résultat de recherche :</strong> Coauteur de l’article «  <a href="https://doi.org/10.13182/T126-37482" target="_blank" rel="noopener" title="Titre ou libellé original : Development of Thermal Scattering Law for Hydrogen Fluoride for Criticality Safety Applications">Développement d’une loi de diffusion thermique pour le fluorure d’hydrogène dans les applications de sûreté-criticité</a> », publié dans les actes de NCSD 2022, p. 47–56.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+      <h2>Formation</h2>
+      <div class="timeline">
+        <div class="education-item phd-item">
+          <div class="education-year">2015 – 2018</div>
+          <div class="education-details">
+            <h3>Doctorat</h3>
+            <p class="institution">Université de Lille, France</p>
+          </div>
+          <button type="button" class="read-more-link" aria-expanded="false" onclick="toggleDetails(this)">Consulter les détails de la thèse</button>
+          <div class="supervision-details phd-details">
+            <div class="phd-content">
+              <p><strong>Titre de la thèse :</strong> <a href="https://theses.fr/2018LILUR036" target="_blank" rel="noopener">Approche théorique et expérimentale pour la génération d’une loi de diffusion thermique de l’eau légère</a></p>
+              <p><strong>Encadrement :</strong> Dr Luiz Leal, Dr Florent Réal, Dr Valérie Vallet</p>
+              <p class="thesis-description">Ces recherches portaient sur le développement de données de sections efficaces de diffusion thermique à partir de mesures de sections efficaces doublement différentielles par temps de vol et de simulations atomistiques pour des applications au transport neutronique.</p>
+              <p><strong>Attribution de temps de faisceau · 2018 :</strong> Obtention de temps de faisceau au laboratoire national d’Oak Ridge (ORNL, États-Unis) pour des recherches expérimentales sur la diffusion des neutrons thermiques.</p>
+              <p><strong>Travaux poursuivis après la thèse · 2020 :</strong> Obtention d’une nouvelle allocation de temps de faisceau à l’ORNL, contribuant au développement de lois de diffusion thermique après le doctorat.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-year">2011 – 2014</div>
+          <div class="education-details">
+            <h3>M.Tech en sciences et technologies nucléaires</h3>
+            <p class="institution">Université de Delhi, Inde</p>
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-year">2012 – 2013</div>
+          <div class="education-details">
+            <h3>Master en énergie nucléaire</h3>
+            <p class="institution">CentraleSupélec, France</p>
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-year">2008 – 2011</div>
+          <div class="education-details">
+            <h3>B.Sc. en physique (parcours Honours)</h3>
+            <p class="institution">Université de Delhi, Inde</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- GET INVOLVED SECTION -->
+    <section id="opportunities" class="section">
+      <h2>Collaborer</h2>
+      <p class="section-intro">Vous souhaitez travailler avec moi à l’ASNR ? J’accueille les demandes d’étudiants et de chercheurs intéressés par les données nucléaires, la physique des réacteurs et la sûreté-criticité.</p>
+
+      <article class="education-item">
+        <h3>Stage de master</h3>
+        <div class="education-year">2027 · 6 mois</div>
+        <h4>Diffusion thermique et sûreté-criticité : explorer le rôle des spectres de phonons</h4>
+        <p><strong>Lieu :</strong> ASNR, Fontenay-aux-Roses, France<br>
+          <strong>Équipe :</strong> Laboratoire de neutronique (LN), Service de neutronique et des risques de criticité (SNC)<br>
+          <strong>Début prévu :</strong> Vers février 2027</p>
+        <p>Évaluer l’influence de nouvelles évaluations de lois de diffusion thermique sur les calculs de sûreté-criticité et étudier l’effet des caractéristiques des spectres de phonons des modérateurs sur le facteur de multiplication effectif, <em>k</em><sub>eff</sub>.</p>
+        <p>Les travaux associent des simulations d’expériences de référence ICSBEP avec MORET 6 et des études numériques avec OpenMC, en faisant varier les positions en énergie et les poids relatifs des bandes de phonons. Le stage permet de se familiariser avec le traitement des données nucléaires au moyen de NJOY et la programmation scientifique en Python.</p>
+        <p><strong>Profil recherché :</strong> Niveau master 2 ou équivalent d’école d’ingénieurs, de préférence en génie nucléaire. Des connaissances en Python ou en C++ sont appréciées.</p>
+        <p><a href="assets/2027_SujetStage_TSL_EN_FR.pdf" target="_blank" rel="noopener">Consulter l’offre de stage complète (anglais / français, PDF)</a></p>
+        <p><a href="mailto:vaibhav.jaiswal@asnr.fr?subject=Renseignements%20sur%20le%20stage%20de%20master%20%E2%80%93%20diffusion%20thermique">Me contacter au sujet du stage</a>.</p>
+      </article>
+
+      <article class="education-item">
+        <h3>Offres de doctorat</h3>
+        <div class="education-year">Début prévu · 2027</div>
+        <h4>Analyse de sensibilité et quantification des incertitudes des données de diffusion thermique</h4>
+        <p>Un doctorat dans la continuité du thème de recherche du stage de master est prévu à l’ASNR. Il portera sur le développement de méthodes d’analyse de sensibilité et de quantification des incertitudes des données de diffusion thermique, ainsi que sur leurs applications à la physique des réacteurs et à la sûreté-criticité.</p>
+        <p><a href="https://indico.in2p3.fr/event/40083/contributions/174881/attachments/102065/158670/T1.5-APED_JAISWAL.pdf" target="_blank" rel="noopener">Consulter la présentation du projet de doctorat (PDF)</a></p>
+        <p><a href="mailto:vaibhav.jaiswal@asnr.fr?subject=Doctorat%202027%20%E2%80%93%20diffusion%20thermique">Me contacter pour discuter du sujet de thèse et des modalités de candidature</a>.</p>
+      </article>
+
+      <article class="education-item">
+        <h3>Offres de postdoctorat</h3>
+        <p>Aucune offre pour le moment.</p>
+      </article>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <h3>Courriel</h3>
+          <a href="mailto:vaibhav.jaiswal@asnr.fr">vaibhav.jaiswal@asnr.fr</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </div>
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/vaibhav-jaiswal/" target="_blank" rel="noopener">vaibhav-jaiswal</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+          <h3>Google Scholar</h3>
+          <a href="https://scholar.google.com/citations?user=OXhBC3QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Consulter le profil</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 4.053-1.666 4.053-3.722 0-2.025-1.628-3.722-4.053-3.722h-2.297z"></path>
+            </svg>
+          </div>
+          <h3>ORCID</h3>
+          <a href="https://orcid.org/0000-0001-6367-8458" target="_blank" rel="noopener">0000-0001-6367-8458</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="currentColor">
+              <rect width="24" height="24" rx="2" fill="none"></rect>
+              <text x="12" y="17" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="currentColor" text-anchor="middle">HAL</text>
+            </svg>
+          </div>
+          <h3>HAL</h3>
+          <a href="https://cv.hal.science/vaibhav-jaiswal" target="_blank" rel="noopener">Consulter les publications</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Retour en haut" title="Retour en haut">
+    <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Dr Vaibhav Jaiswal</h4>
+        <p>Chercheur senior</p>
+        <p>ASNR, France</p>
+      </div>
+      <div class="footer-section">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#research">Recherche</a></li>
+          <li><a href="#recent-activities">Actualités</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#opportunities">Collaborer</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Retrouvez-moi sur</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=OXhBC3QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.linkedin.com/in/vaibhav-jaiswal/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://orcid.org/0000-0001-6367-8458" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://cv.hal.science/vaibhav-jaiswal" target="_blank" rel="noopener">HAL</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Dr Vaibhav Jaiswal. Tous droits réservés. | Dernière mise à jour : novembre 2026</p>
+      <p>Site personnel de recherche. Les opinions exprimées ici n’engagent que moi.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <style>
+      .section { display: block; margin-bottom: 3rem; }
+      .supervision-details { max-height: none; opacity: 1; overflow: visible; }
+      .read-more-link, .header-right { display: none; }
+    </style>
+  </noscript>
+
+  <!-- External JavaScript -->
+  <script src="script-fr.js?v=20261207-fr"></script>
+
+  <!-- Back to Top Button Script -->
+  <script>
+    // Back to Top Button functionality
+    const backToTopButton = document.getElementById('back-to-top');
+
+    if (backToTopButton) {
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          backToTopButton.classList.add('show');
+        } else {
+          backToTopButton.classList.remove('show');
+        }
+      });
+
+      backToTopButton.addEventListener('click', () => {
+        window.scrollTo({
+          top: 0,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+        });
+      });
+    }
+  </script>
+<script src="language-switch.js?v=20261207-fr"></script></body>
+</html>
